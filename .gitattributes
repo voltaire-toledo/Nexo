@@ -37,10 +37,14 @@
 *.go text eol=lf
 *.rs text eol=lf
 
-# Windows scripts
-*.ps1 text eol=crlf
+# Windows scripts & files (LF for PowerShell; CRLF for legacy Windows)
+*.ps1 text eol=lf
+*.psm1 text eol=lf
+*.psd1 text eol=lf
 *.bat text eol=crlf
 *.cmd text eol=crlf
+*.reg text eol=crlf
+desktop.ini text eol=crlf
 
 # Binary assets
 *.ico binary
@@ -64,3 +68,5 @@
 *.woff2 binary
 *.ttf binary
 *.otf binary
+*.wav binary
+*.ans binary
